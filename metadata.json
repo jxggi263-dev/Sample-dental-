@@ -1,0 +1,6 @@
+{
+  "name": "Linden Dental",
+  "description": "Preventive, restorative, and cosmetic dental practice in Ballard, Seattle offering 3D digital diagnostics and transparent treatment planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
